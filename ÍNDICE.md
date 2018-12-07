@@ -11,6 +11,7 @@
 - [CAPÍTULO II](otros/CAPÍTULO-II.md)
 - [Artículo 5. · Principios generales.](art-005.md)
 - [Artículo 6. · Información institucional, organizativa y de planificación.](art-006.md)
+- [Artículo 6 bis. · Registro de actividades de tratamiento.](art-006-bis.md)
 - [Artículo 7. · Información de relevancia jurídica.](art-007.md)
 - [Artículo 8. · Información económica, presupuestaria y estadística.](art-008.md)
 - [Artículo 9. · Control.](art-009.md)
